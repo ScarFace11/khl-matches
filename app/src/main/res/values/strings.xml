@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Матчи КХЛ</string>
+    <string name="header_title">Матчи КХЛ</string>
+    <string name="header_subtitle">Напоминания о матчах вашей команды</string>
+    <string name="pick_team_title">Выберите команду</string>
+    <string name="pick_team_subtitle">КХЛ · расписание и напоминания</string>
+    <string name="your_team">ВАША КОМАНДА</string>
+    <string name="change_team">Сменить</string>
+    <string name="reminders_title">Напоминания</string>
+    <string name="reminders_subtitle">В день матча в 09:00 и за 1 час до начала</string>
+    <string name="section_matches">Ближайшие матчи</string>
+    <string name="loading_teams">Загружаем команды…</string>
+    <string name="loading_matches">Загружаем матчи…</string>
+    <string name="error_teams">Не удалось загрузить команды. Проверьте интернет.</string>
+    <string name="error_matches">Не удалось загрузить матчи. Проверьте интернет.</string>
+    <string name="retry">Повторить</string>
+    <string name="no_matches">Ближайших матчей пока нет.</string>
+    <string name="chip_today">Сегодня</string>
+    <string name="chip_tomorrow">Завтра</string>
+    <string name="chip_live">Идёт сейчас</string>
+    <string name="live_now_format">Матч идёт · %1$s</string>
+    <string name="footer_source">Расписание: открытые данные КХЛ</string>
+    <string name="refresh_desc">Обновить матчи</string>
+    <string name="back_desc">Назад к матчам</string>
+    <string name="notif_channel_name">Напоминания о матчах</string>
+    <string name="notif_channel_description">Напоминания о матчах выбранной команды КХЛ</string>
+    <string name="notif_today_title">Матч сегодня</string>
+    <string name="notif_today_text">%1$s — %2$s, начало в %3$s</string>
+    <string name="notif_hour_title">Матч через час</string>
+    <string name="notif_hour_text">%1$s — %2$s, начало в %3$s</string>
+    <string name="toast_no_team">Сначала выберите команду</string>
+    <string name="widget_description">Ближайший матч и счёт выбранной команды КХЛ</string>
+    <string name="widget_no_team">Команда не выбрана</string>
+    <string name="widget_no_matches">Ближайших матчей нет</string>
+    <string name="widget_chip_live">Идёт сейчас</string>
+    <string name="widget_chip_today">Сегодня</string>
+    <string name="widget_chip_tomorrow">Завтра</string>
+
+    <string name="tab_home">Главная</string>
+    <string name="tab_table">Таблица</string>
+    <string name="tab_history">История</string>
+    <string name="tab_news">Новости</string>
+    <string name="filter_all">Все</string>
+    <string name="filter_home">Дома</string>
+    <string name="filter_away">В гостях</string>
+    <string name="no_filtered_matches">Нет матчей по выбранному фильтру.</string>
+    <string name="live_watch">Смотреть трансляцию</string>
+    <string name="countdown_soon">Матч скоро начнётся</string>
+
+    <string name="table_title">Турнирная таблица</string>
+    <string name="table_empty">Турнирная таблица пока недоступна.</string>
+    <string name="error_table">Не удалось загрузить таблицу. Проверьте интернет.</string>
+    <string name="table_col_games">И</string>
+    <string name="table_col_wins">В</string>
+    <string name="table_col_losses">П</string>
+    <string name="table_col_goals">Ш</string>
+    <string name="table_col_points">О</string>
+    <string name="table_legend">И — игры, В — победы, П — поражения, Ш — шайбы, О — очки</string>
+
+    <string name="history_title">История матчей</string>
+    <string name="history_subtitle">Результаты прошедших игр</string>
+    <string name="history_empty">Прошедших матчей пока нет.</string>
+    <string name="error_history">Не удалось загрузить историю матчей. Проверьте интернет.</string>
+
+    <string name="news_title">Новости</string>
+    <string name="news_empty">Новостей пока нет.</string>
+    <string name="error_news">Не удалось загрузить новости. Проверьте интернет.</string>
+    <string name="news_open">Открыть на КХЛ</string>
+    <string name="news_label">Новость</string>
+
+    <string name="detail_title">Матч</string>
+    <string name="detail_loading">Загружаем матч…</string>
+    <string name="error_detail">Не удалось загрузить информацию о матче. Проверьте интернет.</string>
+    <string name="detail_goals">Голы</string>
+    <string name="detail_no_goals">Голов в этом матче нет.</string>
+    <string name="detail_stats">Статистика матча</string>
+    <string name="detail_video">Видео</string>
+    <string name="detail_highlight">Обзор матча</string>
+    <string name="detail_condensed">Сокращённый обзор</string>
+    <string name="detail_full">Запись трансляции</string>
+    <string name="detail_live">Трансляция</string>
+    <string name="detail_open_khl">Открыть на КХЛ</string>
+    <string name="detail_periods">Счёт по периодам</string>
+    <string name="detail_result">Результат</string>
+    <string name="detail_arena">Арена</string>
+    <string name="video_title">Видео</string>
+    <string name="video_error">Не удалось открыть видео</string>
+    <string name="video_loading">Загружаем видео…</string>
+    <string name="video_open_browser">Открыть в браузере</string>
+
+    <string name="loading_table">Загружаем таблицу…</string>
+    <string name="loading_history">Загружаем историю…</string>
+    <string name="loading_news">Загружаем новости…</string>
+
+    <string name="widget_prev">Предыдущий матч</string>
+    <string name="widget_next">Следующий матч</string>
+    <string name="widget_live_short">Идёт</string>
+
+    <string name="update_available">Доступно обновление %1$s</string>
+    <string name="update_download">Скачать</string>
+    <string name="update_dismiss">Скрыть уведомление</string>
+    <string name="update_hint">Нажмите «Скачать», чтобы установить новую версию</string>
+</resources>
