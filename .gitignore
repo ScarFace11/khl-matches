@@ -5,5 +5,7 @@ app/build/
 local.properties
 *.apk
 .freebuff/
+keystore/
+keystore.properties
 .idea/
 *.iml
