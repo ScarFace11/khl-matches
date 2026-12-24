@@ -52,6 +52,10 @@
             android:exported="false" />
 
         <receiver
+            android:name=".WidgetNavReceiver"
+            android:exported="false" />
+
+        <receiver
             android:name=".MatchReminderReceiver"
             android:exported="false" />
 

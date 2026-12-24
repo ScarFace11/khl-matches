@@ -8,12 +8,14 @@ object MatchStore {
     private const val PREFS = "khl_prefs"
     private const val KEY_TEAM = "team_json"
     private const val KEY_MATCHES = "matches_json"
+    private const val KEY_HISTORY = "history_json"
     private const val KEY_ENABLED = "reminders_enabled"
     private const val KEY_CODES = "scheduled_codes"
     private const val KEY_STAGE = "stage_json"
     private const val KEY_STANDINGS = "standings_json"
     private const val KEY_NEWS = "news_json"
     private const val KEY_WIDGET_INDEX = "widget_index"
+    private const val KEY_WIDGET_MATCH_ID = "widget_match_id"
 
     private fun prefs(context: Context) =
         context.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
@@ -32,8 +34,18 @@ object MatchStore {
         prefs(context).edit().putString(KEY_TEAM, teamToJson(team).toString()).apply()
     }
 
-    fun loadMatches(context: Context): List<Match> {
-        val json = prefs(context).getString(KEY_MATCHES, null) ?: return emptyList()
+    fun loadMatches(context: Context): List<Match> =
+        parseMatches(prefs(context).getString(KEY_MATCHES, null))
+
+    fun loadHistory(context: Context): List<Match> =
+        parseMatches(prefs(context).getString(KEY_HISTORY, null))
+
+    fun saveHistory(context: Context, matches: List<Match>) {
+        prefs(context).edit().putString(KEY_HISTORY, matchesToJson(matches)).apply()
+    }
+
+    private fun parseMatches(json: String?): List<Match> {
+        if (json == null) return emptyList()
         return try {
             val arr = JSONArray(json)
             val result = mutableListOf<Match>()
@@ -70,6 +82,10 @@ object MatchStore {
     }
 
     fun saveMatches(context: Context, matches: List<Match>) {
+        prefs(context).edit().putString(KEY_MATCHES, matchesToJson(matches)).apply()
+    }
+
+    private fun matchesToJson(matches: List<Match>): String {
         val arr = JSONArray()
         matches.forEach { m ->
             val o = JSONObject()
@@ -89,7 +105,7 @@ object MatchStore {
                 .put("teamB", teamToJson(m.teamB))
             arr.put(o)
         }
-        prefs(context).edit().putString(KEY_MATCHES, arr.toString()).apply()
+        return arr.toString()
     }
 
     fun loadStage(context: Context): StageInfo? {
@@ -220,6 +236,14 @@ object MatchStore {
 
     fun setWidgetIndex(context: Context, index: Int) {
         prefs(context).edit().putInt(KEY_WIDGET_INDEX, index).apply()
+    }
+
+    /** 0 means "nearest match" (live or next upcoming). */
+    fun widgetMatchId(context: Context): Long =
+        prefs(context).getLong(KEY_WIDGET_MATCH_ID, 0L)
+
+    fun setWidgetMatchId(context: Context, matchId: Long) {
+        prefs(context).edit().putLong(KEY_WIDGET_MATCH_ID, matchId).apply()
     }
 
     fun remindersEnabled(context: Context): Boolean =

@@ -1314,6 +1314,8 @@ class MainActivity : Activity() {
     private fun selectTeam(t: Team) {
         MatchStore.saveTeam(this, t)
         MatchStore.setWidgetIndex(this, 0)
+        MatchStore.setWidgetMatchId(this, 0L)
+        MatchStore.saveHistory(this, emptyList())
         MatchStore.saveNews(this, emptyList())
         team = t
         matches = emptyList()
@@ -1453,6 +1455,7 @@ class MainActivity : Activity() {
                 historyLoading = false
                 result.onSuccess { list ->
                     history = list
+                    MatchStore.saveHistory(this, list)
                     historyLoaded = true
                     historyError = null
                 }.onFailure {
