@@ -4,30 +4,50 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- White ice arc above the puck -->
+    <!-- Soft shadow under the puck -->
     <path
-        android:pathData="M27,46 C33,31 75,31 81,46"
-        android:strokeColor="#FFFFFFFF"
-        android:strokeWidth="5"
-        android:strokeLineCap="round"
-        android:fillColor="#00000000" />
-    <!-- Small snow dot -->
-    <path
-        android:pathData="M54,27 A3,3 0 1 1 53.99,27 Z"
-        android:fillColor="#FFFFDB4D" />
+        android:fillColor="#22000000"
+        android:pathData="M29,83 A29,9 0 1 1 87,83 A29,9 0 1 1 29,83 Z" />
     <!-- Puck body -->
     <path
-        android:fillColor="#FFF0B400"
-        android:pathData="M30,58 L30,70 A24,9.5 0 0 0 78,70 L78,58 Z" />
+        android:fillColor="#FF141414"
+        android:pathData="M25,54 L25,72 A29,10.5 0 0 0 83,72 L83,54 Z" />
     <!-- Puck top -->
     <path
-        android:fillColor="#FFFFDB4D"
-        android:pathData="M30,58 A24,9.5 0 1 1 78,58 A24,9.5 0 1 1 30,58 Z" />
-    <!-- Gloss line on the puck top -->
+        android:fillColor="#FF2A2A2A"
+        android:pathData="M25,54 A29,10.5 0 1 1 83,54 A29,10.5 0 1 1 25,54 Z" />
+    <!-- Edge of the puck top -->
     <path
-        android:pathData="M37,55 Q42,51 50,50"
-        android:strokeColor="#FFFFF3B0"
-        android:strokeWidth="2.5"
+        android:pathData="M25,54 A29,10.5 0 1 1 83,54 A29,10.5 0 1 1 25,54 Z"
+        android:strokeColor="#FF0A0A0A"
+        android:strokeWidth="1.4"
+        android:fillColor="#00000000" />
+    <!-- Gloss on the puck top -->
+    <path
+        android:pathData="M34,51 Q40,45 50,44"
+        android:strokeColor="#66FFFFFF"
+        android:strokeWidth="2.4"
         android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <!-- "КХЛ" letters on the puck side -->
+    <path
+        android:pathData="M37.5,60 L37.5,73 M46,60 L37.5,66.5 M41,64.6 L46.5,73"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M48.5,60 L57.5,73 M57.5,60 L48.5,73"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M59.5,73 L62.5,60 L70.5,60 L70.5,73"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
         android:fillColor="#00000000" />
 </vector>

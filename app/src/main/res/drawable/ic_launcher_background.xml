@@ -5,6 +5,7 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+    <!-- White ice -->
     <path android:pathData="M0,0h108v108h-108z">
         <aapt:attr name="android:fillColor">
             <gradient
@@ -13,9 +14,25 @@
                 android:endX="108"
                 android:endY="108"
                 android:type="linear">
-                <item android:offset="0" android:color="#FF1B2E5C" />
-                <item android:offset="1" android:color="#FF0A1428" />
+                <item android:offset="0" android:color="#FFFFFFFF" />
+                <item android:offset="0.55" android:color="#FFF0F7FF" />
+                <item android:offset="1" android:color="#FFD5E6F7" />
             </gradient>
         </aapt:attr>
     </path>
+    <!-- Cracks on the ice -->
+    <path
+        android:pathData="M0,18 L13,24 L22,17 L33,25 M22,17 L20,7 M0,56 L8,52 L6,42 M8,90 L19,84 L15,73"
+        android:strokeColor="#FFA7C6E6"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M108,84 L93,78 L84,86 L71,80 M84,86 L88,97 M86,3 L80,14 L91,21 M108,40 L99,45 L102,55"
+        android:strokeColor="#FFA7C6E6"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
 </vector>
