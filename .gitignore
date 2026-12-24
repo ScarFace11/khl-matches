@@ -7,5 +7,6 @@ local.properties
 .freebuff/
 keystore/
 keystore.properties
+RELEASE.md
 .idea/
 *.iml
